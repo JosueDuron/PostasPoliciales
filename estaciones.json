@@ -556,5 +556,410 @@
     "direccion": "Boulevard 15 de Septiembre, La Ceiba, Atlántida",
     "telefono": "2441-0458",
     "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Jefatura de Policía Comayagua",
+    "lat": 14.4608823,
+    "lon": -87.6664399,
+    "ciudad": "Comayagua",
+    "direccion": "Comayagua, Comayagua",
+    "telefono": "",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "Policía Nacional Comayagua (Centro)",
+    "lat": 14.460569,
+    "lon": -87.6651565,
+    "ciudad": "Comayagua",
+    "direccion": "Comayagua, Comayagua",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial La Zarcita",
+    "lat": 14.4713535,
+    "lon": -87.6473141,
+    "ciudad": "Comayagua",
+    "direccion": "La Zarcita, Comayagua",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Esquías",
+    "lat": 14.7379106,
+    "lon": -87.3659125,
+    "ciudad": "Comayagua",
+    "direccion": "Esquías, Comayagua",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Antigua Posta Policial Ajuterique",
+    "lat": 14.3825906,
+    "lon": -87.7134644,
+    "ciudad": "Comayagua",
+    "direccion": "Ajuterique, Comayagua",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Central DPI Siguatepeque",
+    "lat": 14.5936503,
+    "lon": -87.8408823,
+    "ciudad": "Siguatepeque",
+    "direccion": "Siguatepeque, Comayagua",
+    "telefono": "2773-5529",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "UDEP No. 6 - Choluteca",
+    "lat": 13.3059432,
+    "lon": -87.196047,
+    "ciudad": "Choluteca",
+    "direccion": "Choluteca, Choluteca",
+    "telefono": "",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "Posta Policial Choluteca (Sur)",
+    "lat": 13.3142075,
+    "lon": -87.1472005,
+    "ciudad": "Choluteca",
+    "direccion": "Choluteca, Choluteca",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "DPI Choluteca",
+    "lat": 13.3098016,
+    "lon": -87.1796022,
+    "ciudad": "Choluteca",
+    "direccion": "Choluteca, Choluteca",
+    "telefono": "",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "Policía Nacional San Marcos de Colón",
+    "lat": 13.4304533,
+    "lon": -86.8088578,
+    "ciudad": "San Marcos de Colón",
+    "direccion": "San Marcos de Colón, Choluteca",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Dirección Policial de Investigaciones Choluteca (2)",
+    "lat": 13.3055707,
+    "lon": -87.1963784,
+    "ciudad": "Choluteca",
+    "direccion": "Choluteca, Choluteca",
+    "telefono": "",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "Posta Policial Choluteca (Centro)",
+    "lat": 13.3199252,
+    "lon": -87.1699651,
+    "ciudad": "Choluteca",
+    "direccion": "Choluteca, Choluteca",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Danlí",
+    "lat": 14.0392762,
+    "lon": -86.5717099,
+    "ciudad": "Danlí",
+    "direccion": "Danlí, El Paraíso",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional Danlí",
+    "lat": 14.0247914,
+    "lon": -86.56828,
+    "ciudad": "Danlí",
+    "direccion": "Danlí, El Paraíso",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Salida a Jamastrán",
+    "lat": 14.0500472,
+    "lon": -86.5375987,
+    "ciudad": "Danlí",
+    "direccion": "Salida a Jamastrán, Danlí, El Paraíso",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Telica",
+    "lat": 14.723103,
+    "lon": -86.1379545,
+    "ciudad": "Juticalpa",
+    "direccion": "Telica, Olancho",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional Catacamas",
+    "lat": 14.8463755,
+    "lon": -85.8881307,
+    "ciudad": "Catacamas",
+    "direccion": "Catacamas, Olancho",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "UDEP No. 4 - Copán (Santa Rosa de Copán)",
+    "lat": 14.7799972,
+    "lon": -88.7774414,
+    "ciudad": "Santa Rosa de Copán",
+    "direccion": "Colonia Divina Providencia, Santa Rosa de Copán, Copán",
+    "telefono": "2662-0840",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "Policía Nacional Santa Rosa de Copán",
+    "lat": 14.7799555,
+    "lon": -88.7772675,
+    "ciudad": "Santa Rosa de Copán",
+    "direccion": "Santa Rosa de Copán, Copán",
+    "telefono": "2662-0840",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Dulce Nombre de Copán",
+    "lat": 14.8482191,
+    "lon": -88.8354392,
+    "ciudad": "Dulce Nombre de Copán",
+    "direccion": "Dulce Nombre de Copán, Copán",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta de Policía Camagüey",
+    "lat": 15.8623767,
+    "lon": -87.924885,
+    "ciudad": "Puerto Cortés",
+    "direccion": "Camagüey, Puerto Cortés, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Estación Policial Camagüey",
+    "lat": 15.8623468,
+    "lon": -87.9249535,
+    "ciudad": "Puerto Cortés",
+    "direccion": "Camagüey, Puerto Cortés, Cortés",
+    "telefono": "9119-1191",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "UMEP No. 11 - El Progreso",
+    "lat": 15.3946163,
+    "lon": -87.8082829,
+    "ciudad": "El Progreso",
+    "direccion": "El Progreso, Yoro",
+    "telefono": "",
+    "tipo": "UMEP"
+  },
+  {
+    "nombre": "Posta Policial Campo Amapa",
+    "lat": 15.5166596,
+    "lon": -87.8119236,
+    "ciudad": "El Progreso",
+    "direccion": "Campo Amapa, Victoria, Yoro",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Tela (Centro)",
+    "lat": 15.7581923,
+    "lon": -87.4914713,
+    "ciudad": "Tela",
+    "direccion": "Tela, Atlántida",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Tela (Norte)",
+    "lat": 15.7776548,
+    "lon": -87.4793137,
+    "ciudad": "Tela",
+    "direccion": "Tela, Atlántida",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional Tela",
+    "lat": 15.7667875,
+    "lon": -87.4671371,
+    "ciudad": "Tela",
+    "direccion": "Tela, Atlántida",
+    "telefono": "2448-6800",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Tela (Calle 11)",
+    "lat": 15.7836776,
+    "lon": -87.4529467,
+    "ciudad": "Tela",
+    "direccion": "Calle 11, Tela, Atlántida",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial French Harbour, Roatán",
+    "lat": 16.3526201,
+    "lon": -86.4578959,
+    "ciudad": "Roatán",
+    "direccion": "French Harbour, Islas de la Bahía",
+    "telefono": "2236-1200",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Villami, Gracias",
+    "lat": 14.621423,
+    "lon": -88.5894447,
+    "ciudad": "Gracias",
+    "direccion": "Gracias, Lempira",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Agua Fría, Nacaome",
+    "lat": 13.4680163,
+    "lon": -87.5505263,
+    "ciudad": "Nacaome",
+    "direccion": "Agua Fría, Valle",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Jícaro Galán",
+    "lat": 13.5310141,
+    "lon": -87.4381769,
+    "ciudad": "Nacaome",
+    "direccion": "Jícaro Galán, Valle",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Jefatura de Policía Nacaome",
+    "lat": 13.5359476,
+    "lon": -87.4885082,
+    "ciudad": "Nacaome",
+    "direccion": "Nacaome, Valle",
+    "telefono": "",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "Policía Nacional Ocotepeque (Centro)",
+    "lat": 14.434708,
+    "lon": -89.1861526,
+    "ciudad": "Ocotepeque",
+    "direccion": "Ocotepeque, Ocotepeque",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Ocotepeque (V-921)",
+    "lat": 14.3227858,
+    "lon": -88.9927958,
+    "ciudad": "Ocotepeque",
+    "direccion": "V-921, Ocotepeque",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Trujillo",
+    "lat": 15.9417508,
+    "lon": -85.9135294,
+    "ciudad": "Trujillo",
+    "direccion": "Jericó, Trujillo, Colón",
+    "telefono": "3380-3380",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Ilanga",
+    "lat": 15.7031074,
+    "lon": -86.085076,
+    "ciudad": "Trujillo",
+    "direccion": "Rigores, Trujillo, Colón",
+    "telefono": "9615-0232",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial La Paz, La Lima",
+    "lat": 15.4367706,
+    "lon": -87.9074123,
+    "ciudad": "La Lima",
+    "direccion": "La Lima, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "UDEP No. 18 - Yoro",
+    "lat": 15.1365201,
+    "lon": -87.1254273,
+    "ciudad": "Yoro",
+    "direccion": "3ª Avenida Sureste, Yoro, Yoro",
+    "telefono": "2671-2540",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "Estación de Policía Yoro",
+    "lat": 15.1370538,
+    "lon": -87.1252754,
+    "ciudad": "Yoro",
+    "direccion": "2ª Avenida, Yoro, Yoro",
+    "telefono": "9969-8776",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Posta Policial Toyos",
+    "lat": 15.5460027,
+    "lon": -87.6515315,
+    "ciudad": "Yoro",
+    "direccion": "Toyos, Yoro",
+    "telefono": "2647-4409",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Jocón",
+    "lat": 15.2921954,
+    "lon": -86.9171771,
+    "ciudad": "Yoro",
+    "direccion": "Jocón, Yoro",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Sulaco",
+    "lat": 14.9140487,
+    "lon": -87.2654165,
+    "ciudad": "Yoro",
+    "direccion": "Sulaco, Yoro",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial La Esperanza",
+    "lat": 14.3086516,
+    "lon": -88.177636,
+    "ciudad": "La Esperanza",
+    "direccion": "La Esperanza, Intibucá",
+    "telefono": "2783-0670",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional Marcala",
+    "lat": 14.1562309,
+    "lon": -88.037697,
+    "ciudad": "Marcala",
+    "direccion": "Marcala, La Paz",
+    "telefono": "2764-5715",
+    "tipo": "Posta Policial"
   }
 ]
