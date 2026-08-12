@@ -1,0 +1,560 @@
+[
+  {
+    "nombre": "Posta Policial Colonia Las Ayestas",
+    "lat": 14.10182,
+    "lon": -87.22007,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Las Ayestas, Tegucigalpa",
+    "telefono": "2201-0302",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Barrio Belén",
+    "lat": 14.0713,
+    "lon": -87.2242,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Barrio Belén, Tegucigalpa",
+    "telefono": "2201-0808",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Colonia Kennedy",
+    "lat": 14.06497,
+    "lon": -87.18003,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Kennedy, Primera Entrada, Tegucigalpa",
+    "telefono": "2228-4800",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Colonia El Sitio",
+    "lat": 14.11,
+    "lon": -87.18,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia El Sitio, Tegucigalpa",
+    "telefono": "2221-6888",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Villa Vieja",
+    "lat": 14.088,
+    "lon": -87.155,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Villa Vieja, CA-6, Tegucigalpa",
+    "telefono": "2228-2779",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Hato de Enmedio",
+    "lat": 14.07267,
+    "lon": -87.16925,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Hato de Enmedio, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Core 7 - Colonia Lara Norte",
+    "lat": 14.098,
+    "lon": -87.208,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Lara Norte, Ave. Manuel José Arce, Tegucigalpa",
+    "telefono": "2237-4184",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Mercado",
+    "lat": 14.105,
+    "lon": -87.205,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Zona del Mercado, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-1 El Edén",
+    "lat": 14.052,
+    "lon": -87.225,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia El Edén, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-2 El Mandén",
+    "lat": 14.078,
+    "lon": -87.245,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia El Mandén, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-3 San Miguel",
+    "lat": 14.115,
+    "lon": -87.175,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia San Miguel, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-4 Kennedy",
+    "lat": 14.068,
+    "lon": -87.185,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Kennedy, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-5 El Belén",
+    "lat": 14.065,
+    "lon": -87.23,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia El Belén, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-6 La Granja",
+    "lat": 14.058,
+    "lon": -87.175,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia La Granja, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Distrito Policial 1-7 San Francisco",
+    "lat": 14.048,
+    "lon": -87.205,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia San Francisco, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Distrito Policial"
+  },
+  {
+    "nombre": "Dirección General - Policía Nacional (El Ocotal)",
+    "lat": 14.0833,
+    "lon": -87.2167,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Aldea El Ocotal, Carretera al Batallón, Comayagüela",
+    "telefono": "",
+    "tipo": "Jefatura Nacional"
+  },
+  {
+    "nombre": "Jefatura Metropolitana No. 1 - Distrito Central",
+    "lat": 14.0723,
+    "lon": -87.1921,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Tegucigalpa, Francisco Morazán",
+    "telefono": "",
+    "tipo": "Jefatura Metropolitana"
+  },
+  {
+    "nombre": "DPI - Dirección Policial de Investigación (Tegucigalpa)",
+    "lat": 14.06497,
+    "lon": -87.18003,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Kennedy, Primera Entrada, Tegucigalpa",
+    "telefono": "8977-0428",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "Sub-Estación Policial Centro",
+    "lat": 14.1139,
+    "lon": -87.2028,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Barrio El Centro, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Posta Policial Chamelecón",
+    "lat": 15.38333,
+    "lon": -88.01667,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Chamelecón, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Nuevo Chamelecón",
+    "lat": 15.43334,
+    "lon": -88.02341,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Nuevo Chamelecón, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Barrio La Guardia",
+    "lat": 15.48,
+    "lon": -88.03,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Barrio La Guardia, inicio Av. New Orleans, Zona Industrial, San Pedro Sula",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "UMEP No. 5 - Policía Nacional",
+    "lat": 15.4983,
+    "lon": -88.0252,
+    "ciudad": "San Pedro Sula",
+    "direccion": "3ª Avenida SO, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "UMEP"
+  },
+  {
+    "nombre": "UMEP No. 7 - Policía Nacional",
+    "lat": 15.502,
+    "lon": -88.018,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "UMEP"
+  },
+  {
+    "nombre": "DPI - Dirección Policial de Investigación (SPS)",
+    "lat": 15.4692,
+    "lon": -87.9642,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Colonia Calpules, San Pedro Sula, Cortés",
+    "telefono": "8977-0428",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "Primera Estación Policial",
+    "lat": 15.505,
+    "lon": -88.02,
+    "ciudad": "San Pedro Sula",
+    "direccion": "FXXG+98F, San Pedro Sula, Cortés",
+    "telefono": "2552-8880 ext. 911",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Estación Policial Suncery",
+    "lat": 15.499,
+    "lon": -88.0128,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Jefatura Metropolitana No. 2 - San Pedro Sula",
+    "lat": 15.5042,
+    "lon": -88.025,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Jefatura Metropolitana"
+  },
+  {
+    "nombre": "Jefatura Departamental No. 5 - Cortés",
+    "lat": 15.5,
+    "lon": -88.0333,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Jefatura Departamental"
+  },
+  {
+    "nombre": "Jefatura Departamental No. 1 - La Ceiba",
+    "lat": 15.7835,
+    "lon": -86.7922,
+    "ciudad": "La Ceiba",
+    "direccion": "La Ceiba, Atlántida",
+    "telefono": "",
+    "tipo": "Jefatura Departamental"
+  },
+  {
+    "nombre": "Jefatura Departamental No. 3 - Comayagua",
+    "lat": 14.4604,
+    "lon": -87.6423,
+    "ciudad": "Comayagua",
+    "direccion": "Comayagua, Comayagua",
+    "telefono": "",
+    "tipo": "Jefatura Departamental"
+  },
+  {
+    "nombre": "Jefatura Departamental No. 6 - Choluteca",
+    "lat": 13.3007,
+    "lon": -87.1908,
+    "ciudad": "Choluteca",
+    "direccion": "Choluteca, Choluteca",
+    "telefono": "",
+    "tipo": "Jefatura Departamental"
+  },
+  {
+    "nombre": "Estación de Policía Barrio El Manchén",
+    "lat": 14.1079146,
+    "lon": -87.1906047,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Barrio El Manchén, Tegucigalpa",
+    "telefono": "9534-8539",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Posta Policial Colonia Nueva Esperanza",
+    "lat": 14.0815049,
+    "lon": -87.2190965,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Nueva Esperanza, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial El Soldado",
+    "lat": 14.0584431,
+    "lon": -87.2560207,
+    "ciudad": "Tegucigalpa",
+    "direccion": "El Soldado, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial San Francisco",
+    "lat": 14.0796083,
+    "lon": -87.2278159,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia San Francisco, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial San José de la Peña",
+    "lat": 14.0571962,
+    "lon": -87.204019,
+    "ciudad": "Tegucigalpa",
+    "direccion": "San José de la Peña, Tegucigalpa",
+    "telefono": "2245-3396",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Estación de Policía Colonia Torocagua",
+    "lat": 14.1009726,
+    "lon": -87.2239996,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Torocagua, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Estación de Policía Villa Vieja (CA-6)",
+    "lat": 14.0436058,
+    "lon": -87.148467,
+    "ciudad": "Tegucigalpa",
+    "direccion": "CA-6, Villa Vieja, Tegucigalpa",
+    "telefono": "2211-8332",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Estación de Policía Villa Nueva",
+    "lat": 14.0631872,
+    "lon": -87.1655349,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Colonia Villa Nueva, Tegucigalpa",
+    "telefono": "2291-2444",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Posta Policial Flor del Campo",
+    "lat": 14.0711327,
+    "lon": -87.2223167,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Flor del Campo, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional de Honduras (Colonia Miraflores Sur)",
+    "lat": 14.098477,
+    "lon": -87.1628123,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Tegucigalpa, Francisco Morazán",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Estación Policial Core 7 - Iglesia Los Dolores",
+    "lat": 14.1089887,
+    "lon": -87.2061418,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Cerca de Iglesia Los Dolores, Tegucigalpa",
+    "telefono": "8843-8972",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Sub-Estación Policial Colonia San Ángel Ulloa",
+    "lat": 14.1008066,
+    "lon": -87.251443,
+    "ciudad": "Tegucigalpa",
+    "direccion": "3er Anillo Periférico, Colonia San Ángel Ulloa, Comayagüela",
+    "telefono": "",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Posta Policial Comayagüela (Zona Centro)",
+    "lat": 14.0956149,
+    "lon": -87.2596719,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Comayagüela, Francisco Morazán",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Barracas de la Policía Nacional de Honduras",
+    "lat": 14.0823144,
+    "lon": -87.2192065,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Cerca de Colonia Nueva Esperanza, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Estación"
+  },
+  {
+    "nombre": "Dirección Nacional de Fuerzas Especiales",
+    "lat": 14.1133945,
+    "lon": -87.1817406,
+    "ciudad": "Tegucigalpa",
+    "direccion": "Tegucigalpa, Francisco Morazán",
+    "telefono": "",
+    "tipo": "Fuerzas Especiales"
+  },
+  {
+    "nombre": "DNII - Dirección Nacional de Investigación e Inteligencia",
+    "lat": 14.0629905,
+    "lon": -87.267161,
+    "ciudad": "Tegucigalpa",
+    "direccion": "RN-33, Tegucigalpa",
+    "telefono": "",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "Posta Policial (FXGH+HJC)",
+    "lat": 15.476439,
+    "lon": -88.0209728,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional Ballena",
+    "lat": 15.4809871,
+    "lon": -88.0283441,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial de Barandillas",
+    "lat": 15.5152217,
+    "lon": -88.0158389,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Barandillas, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Jefatura de Estación Lomas del Carmen",
+    "lat": 15.5293175,
+    "lon": -87.9604488,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Lomas del Carmen, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "UMEP No. 8 - Rivera Hernández",
+    "lat": 15.4713345,
+    "lon": -87.948815,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Rivera Hernández, San Pedro Sula, Cortés",
+    "telefono": "2555-3832",
+    "tipo": "UMEP"
+  },
+  {
+    "nombre": "DPI - Antecedentes Policiales (San Pedro Sula centro)",
+    "lat": 15.4811125,
+    "lon": -88.0286406,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "2556-5166",
+    "tipo": "Investigación"
+  },
+  {
+    "nombre": "Posta Policial La Pradera",
+    "lat": 15.4812351,
+    "lon": -87.9824373,
+    "ciudad": "San Pedro Sula",
+    "direccion": "La Pradera, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Oficinas Policía Nacional Región Nor Atlántica",
+    "lat": 15.4813807,
+    "lon": -88.028513,
+    "ciudad": "San Pedro Sula",
+    "direccion": "San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Jefatura"
+  },
+  {
+    "nombre": "Policía Nacional Preventiva Choloma",
+    "lat": 15.5720705,
+    "lon": -87.9538554,
+    "ciudad": "Choloma",
+    "direccion": "Choloma, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Satélite Segunda Etapa",
+    "lat": 15.4915312,
+    "lon": -87.9894711,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Satélite Segunda Etapa, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial de Armenta",
+    "lat": 15.5676961,
+    "lon": -88.0344384,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Armenta, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Colonia La Planeta",
+    "lat": 15.4584715,
+    "lon": -87.9486154,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Colonia La Planeta, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Posta Policial Boulevard del Aeropuerto",
+    "lat": 15.4802297,
+    "lon": -87.9316494,
+    "ciudad": "San Pedro Sula",
+    "direccion": "Boulevard a Aeropuerto Ramón Villeda Morales, San Pedro Sula, Cortés",
+    "telefono": "",
+    "tipo": "Posta Policial"
+  },
+  {
+    "nombre": "Policía Nacional La Ceiba (Boulevard 15 de Septiembre)",
+    "lat": 15.7754819,
+    "lon": -86.8017334,
+    "ciudad": "La Ceiba",
+    "direccion": "Boulevard 15 de Septiembre, La Ceiba, Atlántida",
+    "telefono": "2441-0458",
+    "tipo": "Posta Policial"
+  }
+]
